@@ -6,5 +6,15 @@
     "directory": "./public",
     "html_handling": "none",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "aiautomationfarnborough.co.uk/*",
+      "zone_name": "aiautomationfarnborough.co.uk"
+    },
+    {
+      "pattern": "www.aiautomationfarnborough.co.uk/*",
+      "zone_name": "aiautomationfarnborough.co.uk"
+    }
+  ]
 }
